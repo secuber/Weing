@@ -1,0 +1,6 @@
+val weingBuildToolsVersion by extra("34.0.0")
+val weingCompileSdkVersion by extra("android-34")
+val weingTargetSdkVersion by extra(34)
+val weingMinSdkVersion by extra(21)
+val weingJavaVersion by extra(JavaVersion.VERSION_17)
+val weingKotlinJvmTarget by extra("17")

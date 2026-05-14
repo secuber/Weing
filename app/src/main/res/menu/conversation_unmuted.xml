@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!--    cql  静音通知 屏蔽-->
+    <item android:title="@string/conversation_unmuted__mute_notifications"
+          android:visible="false"
+          android:id="@+id/menu_mute_notifications" />
+
+</menu>
